@@ -1,0 +1,29 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  body { width: 380px; font: 13px system-ui, sans-serif; margin: 10px; }
+  textarea { width: 100%; height: 160px; box-sizing: border-box; font: 12px monospace; }
+  .row { display: flex; gap: 8px; align-items: center; margin-top: 8px; }
+  input[type=number] { width: 60px; }
+  button { padding: 5px 12px; cursor: pointer; }
+  #status { margin-top: 8px; color: #555; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+  <textarea id="urls" placeholder="Her satıra bir link yapıştır"></textarea>
+  <div class="row">
+    <label>Maks. sekme: <input id="max" type="number" min="1" value="10"></label>
+    <button id="start">Başlat</button>
+    <button id="stop">Durdur</button>
+  </div>
+  <div id="status"></div>
+  <div id="failed" class="row" hidden>
+    <span><span id="failedCount"></span> link açılamadı</span>
+    <button id="retry">Kuyruğa geri ekle</button>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

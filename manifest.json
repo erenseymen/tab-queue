@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "Tab Queue",
+  "version": "1.1",
+  "description": "Linkleri kuyruğa alır; açık sekme sayısını limitte tutar, sen kapattıkça sıradakini açar.",
+  "permissions": ["tabs", "storage"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_popup": "popup.html", "default_title": "Tab Queue" }
+}
